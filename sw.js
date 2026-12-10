@@ -1,5 +1,5 @@
 // Saagee Ads service worker. Bump VERSION whenever you upload a new index.html.
-var VERSION = 'saagee-v1';
+var VERSION = 'saagee-v2';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 var CDN = [
   'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js',
